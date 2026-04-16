@@ -2,6 +2,8 @@
 import os
 import re
 
+import utils.transport
+import utils.session
 def fix_imports(base_dir):
     ts_files = []
     for root, dirs, files in os.walk(base_dir):
